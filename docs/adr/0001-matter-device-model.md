@@ -20,6 +20,8 @@ review: ../review.md#adr
 | Warning | ModeSelect | None、Warning；只有节点能置为 Warning，控制器只能置为 None |
 | Direction Mode | ModeSelect | Alternating（往复）、Forward（固定正向）、Reverse（固定反向） |
 
+除风扇外，各端点的设备类型使用 Mode Select。
+
 首次上电或没有保存的设置时，各端点的初始值为：角色 Independent、正向风向 Exhaust、风向模式 Alternating、往复周期 60 s、风力关闭、Warning 为 None。
 
 ### 显示文字
@@ -109,4 +111,3 @@ Matter 没有选项图标字段，只能把符号写进标签文字，试用后�
 - 设备端的显示文字固定为英文，没有多语言机制。
 - 风向模式是日常会改的设置，在控制器中归入配置类别，不出现在风扇的控制界面。
 - 风扇的百分比滑块只能落在 0、33、66、100，其余值被归入相邻档位。
-- 各端点的设备类型使用 Mode Select。

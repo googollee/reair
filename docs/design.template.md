@@ -27,4 +27,4 @@ review: review.md#design
 
 ## 相关决策
 
-<!-- 链接生效的 ADR，如 [0001 xxx](adr/0001-xxx.md) -->
+<!-- 链接 ADR，如 [0001 xxx](adr/0001-xxx.md)；提议的 ADR 只在分支上引用，合入主线前须已生效 -->
